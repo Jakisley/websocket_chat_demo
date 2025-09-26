@@ -1,0 +1,48 @@
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+#chat {
+  border: 1px solid #ccc;
+  padding: 10px;
+  height: 320px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  background: #f9f9f9;
+}
+
+.system {
+  color: #999;
+  font-style: italic;
+}
+
+.me {
+  color: green;
+}
+
+.other {
+  color: blue;
+}
+
+#controls {
+  display: flex;
+  gap: 6px;
+}
+
+#msg {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #3182ce;
+  color: #fff;
+  cursor: pointer;
+}
